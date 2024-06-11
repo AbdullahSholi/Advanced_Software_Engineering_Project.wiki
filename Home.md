@@ -13,10 +13,10 @@ This platform promotes urban gardening, sustainable living, and community-driven
 
  ## Key Features
 
- **1. User Authentication and Authorization**
+> **1. User Authentication and Authorization**
 
- * Seamless authentication with third-party services like Gmail or GitHub using OAuth 2.0.
- * Secure authorization using access tokens in the Authorization header for role-based access control.
+ >* Seamless authentication with third-party services like Gmail or GitHub using OAuth 2.0.
+ >* Secure authorization using access tokens in the Authorization header for role-based access control.
 
  **2. Community Gardens**
 
