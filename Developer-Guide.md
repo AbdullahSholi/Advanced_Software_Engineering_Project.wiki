@@ -54,6 +54,18 @@ We welcome contributions from developers of all skill levels! Whether you're fix
 
 Please provide a clear and descriptive title for your pull request and explain the purpose of your changes in the description. Be prepared to address any feedback or questions from maintainers during the review process.
 
+# GitHub Branching Strategy
+
+## GitHub Branching Strategy
+
+Our project follows a Git branching model based on the popular [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). The main branches in our repository are:
+
+- **main**: The main development branch where stable and production-ready code resides.
+- **dev**: The integration branch where feature branches are merged before being deployed to production.
+- **feature branches**: Individual branches created for developing new features. These branches are created off the `dev` branch and merged back into it once the feature is complete.
+
+When working on a new feature or fixing a bug, always create a new branch from `dev` and name it appropriately to reflect the changes you're making. This ensures a clean and organized Git history and makes it easier to manage and review code changes.
+
 # Authors
 
 - [Abdullah Sholi](https://github.com/AbdullahSholi)
