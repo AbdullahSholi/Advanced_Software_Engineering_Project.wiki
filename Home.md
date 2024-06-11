@@ -87,7 +87,7 @@ _**Error Handling and Logging**_
 - [Developer Guide](https://github.com/your-repo/wiki/Developer-Guide): Learn about the Repo and how to contribute to the GreenThumb API project.
 - [Tools and Technologies Used](https://github.com/your-repo/wiki/Tools-and-Technologies-Used): Explore the tools and technologies used in the development of the GreenThumb API.
 
-### Authors
+
 # Authors
 
 - [Abdullah Sholi](https://github.com/AbdullahSholi)
