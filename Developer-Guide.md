@@ -76,7 +76,6 @@ When working on a new feature or fixing a bug, always create a new branch from `
 
 
 Copyright © 2024 GreenThumb. All rights reserved.
-
 </pre>
 <button class="copy-button" onclick="copyToClipboard()"></button>
 </div>
