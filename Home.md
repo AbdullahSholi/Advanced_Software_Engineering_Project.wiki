@@ -56,18 +56,18 @@ This platform promotes urban gardening, sustainable living, and community-driven
 
 ## Mandatory Features
 
-_**CRUD Operations**_
+_1. **CRUD Operations**_
 * Implement basic CRUD operations on the MySQL database to enable the creation, retrieval, update, and deletion of application data.
 
-_**API Documentation**_
+_2. **API Documentation**_
 
 * Fully document the API using tools such as Swagger or Postman to enable other developers to understand how to use the API.
 
-_**User Privacy and Data Security**_
+_3. **User Privacy and Data Security**_
 
 * Implement stringent privacy and security measures to protect users' data.
 
-_**Error Handling and Logging**_
+_4. **Error Handling and Logging**_
 
 * Implement error handling and logging to assist with debugging and troubleshooting.
 
