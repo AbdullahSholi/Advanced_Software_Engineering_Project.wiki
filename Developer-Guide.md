@@ -34,7 +34,7 @@ GreenThumb/
 │ 
 └── README.md                  # Project README file
 </pre>
-<button class="copy-button" onclick="copyToClipboard()">Copy</button>
+<button class="copy-button" onclick="copyToClipboard()"></button>
 </div>
 
 
