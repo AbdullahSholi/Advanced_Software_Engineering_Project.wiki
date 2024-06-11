@@ -73,25 +73,27 @@ _**Error Handling and Logging**_
 
 ## Additional Resources
 
-**GitHub Repository**
+- [GitHub Repository](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project/tree/Rashid-Sawalha): View the source code of the Communi-craft API on GitHub.
+
 * View the source code of the GreenThumb API on GitHub.
 * Feel free to contribute to the project and make it better for everyone!
 
-<div style="border: 1px solid #ccc; padding: 10px; margin-top: 10px;">
 
 
 ## Wiki Pages
-* Home: Home page
-* API Documentation: Explore the API endpoints and usage documentation.
-* Installation: Get started with setting up the GreenThumb API on your local machine.
-* Developer Guide: Learn about the repo and how to contribute to the GreenThumb API project.
-* Tools and Technologies Used: Explore the tools and technologies used in the development of the GreenThumb API.
 
+- [Home](https://github.com/your-repo/wiki/Home): Home page
+- [API Documentation](https://github.com/your-repo/wiki/API-Documentation): Explore the API endpoints and usage documentation.
+- [Installation](https://github.com/your-repo/wiki/Installation): Get started with setting up the Communi-craft API on your local machine.
+- [Developer Guide](https://github.com/your-repo/wiki/Developer-Guide): Learn about the Repo and how to contribute to the Communi-craft API project.
+- [Tools and Technologies Used](https://github.com/your-repo/wiki/Tools-and-Technologies-Used): Explore the tools and technologies used in the development of the Communi-craft API.
+
+### Authors
 # Authors
 
 - [Abdullah Sholi](https://github.com/AbdullahSholi)
 - [Rashid Sawalha](https://github.com/RashidSawalha)
 - [Sharaf Salahat](https://github.com/shareefsalahat443)
 
-</div>
+
 
