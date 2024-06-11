@@ -67,15 +67,10 @@ When working on a new feature or fixing a bug, always create a new branch from `
 
 # Authors
 
-<div class="code-container">
-<pre id="code-to-copy">
-
 - [Abdullah Sholi](https://github.com/AbdullahSholi)
 - [Rashid Sawalha](https://github.com/RashidSawalha)
 - [Sharaf Salahat](https://github.com/shareefsalahat443)
 
 
 Copyright © 2024 GreenThumb. All rights reserved.
-</pre>
-<button class="copy-button" onclick="copyToClipboard()"></button>
-</div>
+
