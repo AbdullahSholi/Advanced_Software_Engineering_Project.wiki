@@ -77,6 +77,9 @@ _**Error Handling and Logging**_
 * View the source code of the GreenThumb API on GitHub.
 * Feel free to contribute to the project and make it better for everyone!
 
+<div style="border: 1px solid #ccc; padding: 10px; margin-top: 10px;">
+
+
 ## Wiki Pages
 * Home: Home page
 * API Documentation: Explore the API endpoints and usage documentation.
@@ -86,6 +89,9 @@ _**Error Handling and Logging**_
 
 # Authors
 
-@AbdullahSholi
-@RashidSawalha
-@shareefsalahat443
+- [Abdullah Sholi](https://github.com/AbdullahSholi)
+- [Rashid Sawalha](https://github.com/RashidSawalha)
+- [Sharaf Salahat](https://github.com/shareefsalahat443)
+
+</div>
+
