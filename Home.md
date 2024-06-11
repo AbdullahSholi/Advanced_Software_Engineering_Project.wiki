@@ -78,7 +78,7 @@ _**Error Handling and Logging**_
 * View the source code of the GreenThumb API on GitHub.
 * Feel free to contribute to the project and make it better for everyone!
 
-<div style="background-color: #1e1e1e; border: 1px solid #ccc; padding: 10px; margin-top: 10px; color: #ccc;">
+<div style="background-color: Green; border: 1px solid #ccc; padding: 10px; margin-top: 10px; color: #ccc;">
 
 
 ## Wiki Pages
