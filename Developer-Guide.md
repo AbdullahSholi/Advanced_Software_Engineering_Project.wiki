@@ -7,8 +7,6 @@ This file is a resource for developers who want to understand the project struct
 
 This section provides an overview of the file structure of the GreenThumb API project. Understanding the organization of files and directories is essential for developers who wish to contribute to the project.
 
-![image](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project/assets/116581983/cf4e875a-2e9e-4c2a-bb81-43ab5fb1ea6a)
-
 ***
 
 ## Directory Structure
