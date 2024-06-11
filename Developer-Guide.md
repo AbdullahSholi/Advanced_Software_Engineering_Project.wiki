@@ -14,7 +14,11 @@ This section provides an overview of the file structure of the GreenThumb API pr
 <pre id="code-to-copy">
 communi-craft/
 ├── node_modules/              # Contains Node.js modules installed via npm
+│ 
+│ 
 ├── src/                       # Main source code directory
+│ 
+│ 
 │   ├── controllers/           # Contains Express.js controller files
 │   ├── models/                # Holds Sequelize ORM model files
 │   ├── routes/                # Houses Express.js route files
@@ -22,9 +26,13 @@ communi-craft/
 │   ├── config/                # Configuration files for CORS, Helmet, and other middleware
 │   ├── util/                  # Utility files containing common functions and services
 │   └── app.js                 # Entry point of the application - The main driver
+│ 
 ├── auth-react-sample/         # A React module for obtaining access tokens from third-party services during development
+│ 
 ├── .env                       # Environment variables file for configuration
+│ 
 ├── package.json               # Node.js project dependencies and metadata
+│ 
 └── README.md                  # Project README file
 </pre>
 <button class="copy-button" onclick="copyToClipboard()">Copy</button>
