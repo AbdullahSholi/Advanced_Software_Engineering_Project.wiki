@@ -11,45 +11,45 @@ The GreenThumb API is a RESTful API built using Express.js. It serves as the bac
 
 This platform promotes urban gardening, sustainable living, and community-driven food production, connecting individuals and communities to collaborate and share knowledge.
 
-## Key Features
+> ## Key Features
 
-**1. User Authentication and Authorization**
+> **1. User Authentication and Authorization**
 
-* Seamless authentication with third-party services like Gmail or GitHub using OAuth 2.0.
-* Secure authorization using access tokens in the Authorization header for role-based access control.
+> * Seamless authentication with third-party services like Gmail or GitHub using OAuth 2.0.
+> * Secure authorization using access tokens in the Authorization header for role-based access control.
 
-**2. Community Gardens**
+> **2. Community Gardens**
 
-* Create, manage, and join community gardens.
-* Track available plots, specific growing conditions (sunlight, soil type, etc.).
-* Facilitate local gardening initiatives.
+> * Create, manage, and join community gardens.
+> * Track available plots, specific growing conditions (sunlight, soil type, etc.).
+> * Facilitate local gardening initiatives.
 
-**3. Crop Planning and Tracking**
+> **3. Crop Planning and Tracking**
 
-* Plan and track gardening activities, including crop rotations, planting schedules, and harvest records.
-* Enable data-driven decision-making and resource optimization.
+> * Plan and track gardening activities, including crop rotations, planting schedules, and harvest records.
+> * Enable data-driven decision-making and resource optimization.
 
-**4. Knowledge Sharing**
+> **4. Knowledge Sharing**
 
-* Access a curated library of gardening guides, tutorials, and best practices.
-* Contribute to the library, fostering knowledge sharing within the community.
+> * Access a curated library of gardening guides, tutorials, and best practices.
+> * Contribute to the library, fostering knowledge sharing within the community.
 
-**5. Resource Exchange**
+> **5. Resource Exchange**
 
-* Exchange or share gardening resources like tools, seeds, compost, and surplus produce.
-* Reduce waste through community-driven resource sharing.
+> * Exchange or share gardening resources like tools, seeds, compost, and surplus produce.
+> * Reduce waste through community-driven resource sharing.
 
-**6. Volunteer Coordination**
+> **6. Volunteer Coordination**
 
-* Coordinate volunteers for community garden maintenance, events, and educational workshops.
-* Facilitate community collaboration and engagement.
+> * Coordinate volunteers for community garden maintenance, events, and educational workshops.
+> * Facilitate community collaboration and engagement.
 
-**7. Local Partnership Integration**
+> **7. Local Partnership Integration**
 
-* Integrate with local nurseries, farms, and organizations to promote their products, services, and events.
-* Enhance the local gardening ecosystem.
+> * Integrate with local nurseries, farms, and organizations to promote their products, services, and events.
+> * Enhance the local gardening ecosystem.
 
-**8. External API Integration**
+> **8. External API Integration**
 
 * Integrate with weather APIs to provide accurate local climate data, enabling informed decisions about planting schedules, watering needs, and crop suitability.
 * Connect with authoritative sources for soil analysis data, pest identification, and organic pest control methods.
