@@ -78,8 +78,7 @@ _**Error Handling and Logging**_
 * View the source code of the GreenThumb API on GitHub.
 * Feel free to contribute to the project and make it better for everyone!
 
-<div style="background-color: Green; border: 1px solid #ccc; padding: 10px; margin-top: 10px; color: #ccc;">
-
+.style {background-color: black;}
 
 ## Wiki Pages
 
@@ -97,5 +96,5 @@ _**Error Handling and Logging**_
 - [Sharaf Salahat](https://github.com/shareefsalahat443)
 
 
-</div>
+Copyright © 2024 GreenThumb. All rights reserved.
 
