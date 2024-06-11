@@ -29,35 +29,3 @@ communi-craft/
 </pre>
 <button class="copy-button" onclick="copyToClipboard()">Copy</button>
 </div>
-
-<script>
-function copyToClipboard() {
-    const code = document.getElementById("code-to-copy").innerText;
-    navigator.clipboard.writeText(code).then(function() {
-        alert("Copied to clipboard!");
-    }, function(err) {
-        console.error("Could not copy text: ", err);
-    });
-}
-</script>
-
-<style>
-.code-container {
-    position: relative;
-    display: inline-block;
-    margin-top: 10px;
-}
-
-.copy-button {
-    position: absolute;
-    right: 0;
-    top: 0;
-    background-color: #4CAF50;
-    color: white;
-    border: none;
-    padding: 5px 10px;
-    cursor: pointer;
-    font-size: 12px;
-    border-radius: 4px;
-}
-</style>
