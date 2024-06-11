@@ -17,8 +17,6 @@ communi-craft/
 │ 
 │ 
 ├── src/                       # Main source code directory
-│ 
-│ 
 │   ├── controllers/           # Contains Express.js controller files
 │   ├── models/                # Holds Sequelize ORM model files
 │   ├── routes/                # Houses Express.js route files
