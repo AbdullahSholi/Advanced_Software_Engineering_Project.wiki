@@ -36,3 +36,17 @@ GreenThumb/
 </pre>
 <button class="copy-button" onclick="copyToClipboard()">Copy</button>
 </div>
+
+
+
+<div class="code-container">
+# Authors
+
+- [Abdullah Sholi](https://github.com/AbdullahSholi)
+- [Rashid Sawalha](https://github.com/RashidSawalha)
+- [Sharaf Salahat](https://github.com/shareefsalahat443)
+
+
+Copyright © 2024 GreenThumb. All rights reserved.
+
+</div>
