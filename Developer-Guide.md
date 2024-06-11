@@ -12,7 +12,7 @@ This section provides an overview of the file structure of the GreenThumb API pr
 
 <div class="code-container">
 <pre id="code-to-copy">
-communi-craft/
+GreenThumb/
 ├── node_modules/              # Contains Node.js modules installed via npm
 │ 
 │ 
