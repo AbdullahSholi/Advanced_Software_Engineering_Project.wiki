@@ -83,9 +83,9 @@ _**Error Handling and Logging**_
 
 - [Home](https://github.com/your-repo/wiki/Home): Home page
 - [API Documentation](https://github.com/your-repo/wiki/API-Documentation): Explore the API endpoints and usage documentation.
-- [Installation](https://github.com/your-repo/wiki/Installation): Get started with setting up the Communi-craft API on your local machine.
-- [Developer Guide](https://github.com/your-repo/wiki/Developer-Guide): Learn about the Repo and how to contribute to the Communi-craft API project.
-- [Tools and Technologies Used](https://github.com/your-repo/wiki/Tools-and-Technologies-Used): Explore the tools and technologies used in the development of the Communi-craft API.
+- [Installation](https://github.com/your-repo/wiki/Installation): Get started with setting up the GreenThumb API on your local machine.
+- [Developer Guide](https://github.com/your-repo/wiki/Developer-Guide): Learn about the Repo and how to contribute to the GreenThumb API project.
+- [Tools and Technologies Used](https://github.com/your-repo/wiki/Tools-and-Technologies-Used): Explore the tools and technologies used in the development of the GreenThumb API.
 
 ### Authors
 # Authors
