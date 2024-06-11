@@ -38,8 +38,6 @@ GreenThumb/
 </div>
 
 
-
-<div class="code-container">
 # Authors
 
 - [Abdullah Sholi](https://github.com/AbdullahSholi)
@@ -48,4 +46,4 @@ GreenThumb/
 
 
 Copyright © 2024 GreenThumb. All rights reserved.
-</div>
+
