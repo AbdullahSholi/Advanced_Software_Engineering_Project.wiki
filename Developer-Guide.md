@@ -64,7 +64,11 @@ Our project follows a Git branching model based on the popular [Gitflow Workflow
 
 When working on a new feature or fixing a bug, always create a new branch from `dev` and name it appropriately to reflect the changes you're making. This ensures a clean and organized Git history and makes it easier to manage and review code changes.
 
+
 # Authors
+
+<div class="code-container">
+<pre id="code-to-copy">
 
 - [Abdullah Sholi](https://github.com/AbdullahSholi)
 - [Rashid Sawalha](https://github.com/RashidSawalha)
@@ -73,3 +77,6 @@ When working on a new feature or fixing a bug, always create a new branch from `
 
 Copyright © 2024 GreenThumb. All rights reserved.
 
+</pre>
+<button class="copy-button" onclick="copyToClipboard()"></button>
+</div>
