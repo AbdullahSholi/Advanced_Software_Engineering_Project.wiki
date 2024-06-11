@@ -36,7 +36,11 @@ GreenThumb/
 </pre>
 <button class="copy-button" onclick="copyToClipboard()"></button>
 </div>
-***
+
+
+# Contribution Guidelines
+
+We welcome contributions from developers of all skill levels! Whether you're fixing a bug, implementing a new feature, or improving documentation, your contributions are valuable to us. Before you start contributing, please take a moment to review the guidelines below.
 
 # Authors
 
