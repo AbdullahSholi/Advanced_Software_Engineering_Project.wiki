@@ -70,7 +70,7 @@ _5. **Error Handling and Logging**_
 
 ## Additional Resources
 
-- [GitHub Repository](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project/tree/Rashid-Sawalha): View the source code of the GreenThumb API on GitHub.
+- [GitHub Repository](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project): View the source code of the GreenThumb API on GitHub.
 
 * View the source code of the GreenThumb API on GitHub.
 * Feel free to contribute to the project and make it better for everyone!
