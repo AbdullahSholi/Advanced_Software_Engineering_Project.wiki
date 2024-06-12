@@ -15,7 +15,6 @@ This platform promotes urban gardening, sustainable living, and community-driven
 
  **1. User Authentication and Authorization**
 
- * Seamless authentication with third-party services like Gmail or GitHub using OAuth 2.0.
  * Secure authorization using access tokens in the Authorization header for role-based access control.
 
  **2. Community Gardens**
@@ -27,11 +26,10 @@ This platform promotes urban gardening, sustainable living, and community-driven
  **3. Crop Planning and Tracking**
 
  * Plan and track gardening activities, including crop rotations, planting schedules, and harvest records.
- * Enable data-driven decision-making and resource optimization.
 
  **4. Knowledge Sharing**
 
- * Access a curated library of gardening guides, tutorials, and best practices.
+ * Access a curated library of gardening guides.
  * Contribute to the library, fostering knowledge sharing within the community.
 
  **5. Resource Exchange**
@@ -49,25 +47,24 @@ This platform promotes urban gardening, sustainable living, and community-driven
  * Integrate with local nurseries, farms, and organizations to promote their products, services, and events.
  * Enhance the local gardening ecosystem.
 
- **8. External API Integration**
-
-* Integrate with weather APIs to provide accurate local climate data, enabling informed decisions about planting schedules, watering needs, and crop suitability.
-* Connect with authoritative sources for soil analysis data, pest identification, and organic pest control methods.
 
 ## Mandatory Features
 
 _1. **CRUD Operations**_
 * Implement basic CRUD operations on the MySQL database to enable the creation, retrieval, update, and deletion of application data.
 
-_2. **API Documentation**_
+_2. **CLI Frontend**_
+* CLI Frontend for the whole project operations.
 
-* Fully document the API using tools such as Swagger or Postman to enable other developers to understand how to use the API.
+_3. **API Documentation**_
 
-_3. **User Privacy and Data Security**_
+* Fully document the API using tools such as Postman to enable other developers to understand how to use the API.
+
+_4. **User Privacy and Data Security**_
 
 * Implement stringent privacy and security measures to protect users' data.
 
-_4. **Error Handling and Logging**_
+_5. **Error Handling and Logging**_
 
 * Implement error handling and logging to assist with debugging and troubleshooting.
 
