@@ -17,20 +17,37 @@ GreenThumb/
 ├── node_modules/              # Contains Node.js modules installed via npm
 │ 
 │ 
-├── src/                       # Main source code directory
-│   ├── controllers/           # Contains Express.js controller files
-│   ├── models/                # Holds Sequelize ORM model files
-│   ├── routes/                # Houses Express.js route files
-│   ├── middlewares/           # Custom middleware functions for error handling, authentication, etc.
-│   ├── config/                # Configuration files for CORS, Helmet, and other middleware
-│   ├── util/                  # Utility files containing common functions and services
-│   └── app.js                 # Entry point of the application - The main driver
+├── controllers/           # Contains Express.js controller files
+├── models/                # Persistance layer
+├── middlewares/           # Custom middleware functions for error handling, authentication, etc.
+├── views/                  # CLI frontend
+├── index.js                 # Entry point of the application - The main driver
+├── routes.js                # contain all our project routes(endpoints)
 │ 
-├── auth-react-sample/         # A React module for obtaining access tokens from third-party services during development
+├── greenthumb.sql/         # our database
 │ 
 ├── .env                       # Environment variables file for configuration
+├── .env.sample                # Environment variables for database
 │ 
 ├── package.json               # Node.js project dependencies and metadata
+│ 
+├── Database_UML_Diagram       # Our Relational Database Entities with it's relations
+│ 
+├── API-Documentation-Swagger.html   # Our api documentation as web page
+│ 
+├── Advanced Software Engineering Project.postman_collection.json   # Our api documentation as json file
+│ 
+├── db-connection.js            # Database Connection & Create tables
+│ 
+├── db.config.js                # Database Configurations
+│ 
+├── db.drawio                   # Database Diagram as drawio file
+│ 
+├── Dockerfile                  # Dockerfile configurations
+│ 
+├── docker-compose.yml          # Configurations for create docker containers
+│ 
+├── wait-for-it.sh             # Dependency for mysql connection
 │ 
 └── README.md                  # Project README file
 </pre>
@@ -59,10 +76,10 @@ Please provide a clear and descriptive title for your pull request and explain t
 Our project follows a Git branching model based on the popular [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). The main branches in our repository are:
 
 - **main**: The main development branch where stable and production-ready code resides.
-- **dev**: The integration branch where feature branches are merged before being deployed to production.
-- **feature branches**: Individual branches created for developing new features. These branches are created off the `dev` branch and merged back into it once the feature is complete.
+- **abdullah-sholi**: Individual branches created for developing new features. 
+- **Rashid-Sawalha**: Individual branches created for developing new features. 
+- **shareef-salahat**: Individual branches created for developing new features. 
 
-When working on a new feature or fixing a bug, always create a new branch from `dev` and name it appropriately to reflect the changes you're making. This ensures a clean and organized Git history and makes it easier to manage and review code changes.
 
 ## Wiki Pages
 
