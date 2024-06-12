@@ -78,7 +78,7 @@ _5. **Error Handling and Logging**_
 
 ## Wiki Pages
 
-- [Home](https://github.com/your-repo/wiki/Home): Home page
+- [Home](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project/wiki): Home page
 - [API Documentation](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project/wiki/API-Documentation): Explore the API endpoints and usage documentation.
 - [Installation](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project/wiki/Installation-Guide): Get started with setting up the GreenThumb API on your local machine.
 - [Developer Guide](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project/wiki/Developer-Guide): Learn about the Repo and how to contribute to the GreenThumb API project.
