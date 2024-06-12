@@ -84,20 +84,12 @@ _5. **Error Handling and Logging**_
 - [Developer Guide](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project/wiki/Developer-Guide): Learn about the Repo and how to contribute to the GreenThumb API project.
 - [Tools and Technologies Used](https://github.com/AbdullahSholi/Advanced_Software_Engineering_Project/wiki/Tools-and-Technologies): Explore the tools and technologies used in the development of the GreenThumb API.
 
-<div class="note">
-You can customize the npm commands in the `package.json` file according to your preferences. Running `npm start` will launch the server in development mode using `nodemon`, which automatically restarts the server when changes are detected in your code.
-</div>
 
 
 # Authors
-<div class="authors">
 - [Abdullah Sholi](https://github.com/AbdullahSholi)
 - [Rashid Sawalha](https://github.com/RashidSawalha)
 - [Sharaf Salahat](https://github.com/shareefsalahat443)
-
-</div>
-
----
 
 Copyright © 2024 GreenThumb. All rights reserved.
 
