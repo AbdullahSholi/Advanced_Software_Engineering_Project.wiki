@@ -73,7 +73,6 @@ Please provide a clear and descriptive title for your pull request and explain t
 
 # GitHub Branching Strategy
 
-Our project follows a Git branching model based on the popular [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). The main branches in our repository are:
 
 - **main**: The main development branch where stable and production-ready code resides.
 - **abdullah-sholi**: Individual branches created for developing new features. 
